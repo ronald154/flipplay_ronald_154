@@ -1,0 +1,34 @@
+{
+  "info": {
+    "name": "FlipPlay Kitsu GET",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Daftar Anime",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/vnd.api+json"
+          }
+        ],
+        "url": "https://kitsu.io/api/edge/anime?page%5Blimit%5D=20"
+      }
+    },
+    {
+      "name": "Cari Naruto",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/vnd.api+json"
+          }
+        ],
+        "url": "https://kitsu.io/api/edge/anime?filter%5Btext%5D=Naruto&page%5Blimit%5D=20"
+      }
+    }
+  ]
+}

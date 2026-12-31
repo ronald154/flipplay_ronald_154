@@ -1,0 +1,10 @@
+/* Gaya tambahan di luar Tailwind */
+/* Pola titik halaman manga, dipakai di hero */
+.halftone {
+  background-image: radial-gradient(#17163F22 1.5px, transparent 1.6px);
+  background-size: 14px 14px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .nudge { animation: nudge 3.2s ease-in-out infinite; }
+  @keyframes nudge { 0%,100% { transform: rotate(-3deg); } 50% { transform: rotate(1deg) translateY(-6px); } }
+}
